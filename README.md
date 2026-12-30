@@ -12,8 +12,8 @@ Cairo, Egypt · [LinkedIn](https://linkedin.com/in/saifelnasrrr) · [8mohamed.ha
 **Motion Studio** — write a brief in plain English, get a 5-8 second clip back: shapes that morph into each other, icons, counters, rings, particles, camera moves, keyframes, typewriter and sweep text effects. Renders to MP4, or ProRes with a real alpha channel.
 → [M0SAIF-ANTNET/motion-studio](https://github.com/M0SAIF-ANTNET/motion-studio)
 
-**Personal assistant** — Arabic-first assistant that runs locally: offline wake word and speech, desktop and browser control, Telegram, proactive notifications.
-→ [M0SAIF-ANTNET/roboos-personal-assistant](https://github.com/M0SAIF-ANTNET/roboos-personal-assistant)
+**Slate Assistant** — a local, Arabic-first assistant for your own Linux laptop: offline wake word and speech, desktop and browser control, Telegram, proactive notifications.
+→ [M0SAIF-ANTNET/slate-assistant](https://github.com/M0SAIF-ANTNET/slate-assistant)
 
 ## Selected work
 
