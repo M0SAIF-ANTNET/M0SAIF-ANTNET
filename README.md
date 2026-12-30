@@ -7,7 +7,7 @@ Cairo, Egypt · [LinkedIn](https://linkedin.com/in/saifelnasrrr) · [8mohamed.ha
 ## Building now
 
 **RoboOS** — a robotics-first, terminal-first Linux on Ubuntu 24.04 LTS: hardware management, robotics and AI toolchains, and one unified `roboos` command interface instead of a stack of setup docs.
-→ [M0SAIF-ANTNET/roboOs](https://github.com/M0SAIF-ANTNET/roboOs)
+→ [M0SAIF-ANTNET/roboos](https://github.com/M0SAIF-ANTNET/roboos)
 
 **Motion Studio** — write a brief in plain English, get a 5-8 second clip back: shapes that morph into each other, icons, counters, rings, particles, camera moves, keyframes, typewriter and sweep text effects. Renders to MP4, or ProRes with a real alpha channel.
 → [M0SAIF-ANTNET/motion-studio](https://github.com/M0SAIF-ANTNET/motion-studio)
@@ -23,9 +23,9 @@ Cairo, Egypt · [LinkedIn](https://linkedin.com/in/saifelnasrrr) · [8mohamed.ha
 | [MicroStation-API](https://github.com/M0SAIF-ANTNET/MicroStation-API) | Offline pipeline that turns an Arabic or English engineering brief into a validated CAD drawing — `.dgn` through MicroStation V8i, or SVG/DXF with no CAD install |
 | [Drug discovery ML](https://github.com/M0SAIF-ANTNET/drug-discovery-ml) | EGFR bioactivity prediction from chemical structure: ChEMBL dataset, scaffold split, tuned classifiers |
 | [Fraud detection](https://github.com/M0SAIF-ANTNET/financial-fraud-detection-system) | Kafka ingestion, stateful feature engineering, Random Forest scoring and a live risk dashboard |
-| [Ultrasonic sleep](https://github.com/M0SAIF-ANTNET/ULTRASONIC_SLEEP_SYSTEM) | Sleep system with an ML layer: quiz, recommendation, approval, morning feedback over an ESP32 backend |
+| [Ultrasonic sleep](https://github.com/M0SAIF-ANTNET/ultrasonic-sleep-system) | Sleep system with an ML layer: quiz, recommendation, approval, morning feedback over an ESP32 backend |
 | [Smart safe](https://github.com/M0SAIF-ANTNET/Smart-Locking-System) | ESP32 multi-factor lock firmware: keypad, RFID, servo, OLED display, MQTT telemetry |
-| [Jahez](https://github.com/M0SAIF-ANTNET/jahez-website-Event-management-system) | Event management, community platform and certificate system |
+| [Jahez](https://github.com/M0SAIF-ANTNET/jahez) | Event management, community platform and certificate system |
 | [pydns](https://github.com/M0SAIF-ANTNET/pydns) | Local domain manager: clean domains instead of localhost ports |
 
 ## Tools I reach for
