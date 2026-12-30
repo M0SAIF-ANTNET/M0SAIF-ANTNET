@@ -1,18 +1,37 @@
-# About Me:
-Building open source<br>I’m looking to collaborate on Data Engineering and MERN projects<br>How to reach me: 8mohamed.hany8@gmail.com<br>
+# Mohamed Abdelsamea
 
+I build systems that run on their own: robotics, local AI, and tools that turn a sentence into something that works.
 
-## Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/saifelnasrrr) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:8mohamed.hany8@gmail.com) 
+Cairo, Egypt · [LinkedIn](https://linkedin.com/in/saifelnasrrr) · [8mohamed.hany8@gmail.com](mailto:8mohamed.hany8@gmail.com)
 
-# Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+## Building now
 
-# GitHub Stats:
-<div align="center">
-<img src="https://github-readme-stats.shion.dev/api?username=M0SAIF-ANTNET&theme=omni&hide_border=false&include_all_commits=true&count_private=true" />
-<br><br>
-<img src="https://streak-stats.demolab.com/?user=M0SAIF-ANTNET&theme=omni&hide_border=false" />
-<br><br>
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=M0SAIF-ANTNET&theme=omni&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
-</div>
+**RoboOS** — a robotics-first, terminal-first Linux on Ubuntu 24.04 LTS: hardware management, robotics and AI toolchains, and one unified `roboos` command interface instead of a stack of setup docs.
+→ [M0SAIF-ANTNET/roboOs](https://github.com/M0SAIF-ANTNET/roboOs)
+
+**Motion Studio** — write a brief in plain English, get a 5-8 second clip back: shapes that morph into each other, icons, counters, rings, particles, camera moves, keyframes, typewriter and sweep text effects. Renders to MP4, or ProRes with a real alpha channel.
+→ [M0SAIF-ANTNET/motion-studio](https://github.com/M0SAIF-ANTNET/motion-studio)
+
+**RoboOS Assistant** — Arabic-first assistant that runs locally: offline wake word and speech, desktop and browser control, Telegram, proactive notifications.
+→ [M0SAIF-ANTNET/roboos-personal-assistant](https://github.com/M0SAIF-ANTNET/roboos-personal-assistant)
+
+## Selected work
+
+| Project | What it does |
+| --- | --- |
+| [Roshyti](https://github.com/M0SAIF-ANTNET/roshyti) | Prescription fulfillment for Egypt: compares pharmacy stock across Greater Cairo, returns the cheapest complete plan, pharmacies confirm item by item |
+| [MicroStation-API](https://github.com/M0SAIF-ANTNET/MicroStation-API) | Offline pipeline that turns an Arabic or English engineering brief into a validated CAD drawing — `.dgn` through MicroStation V8i, or SVG/DXF with no CAD install |
+| [Drug discovery ML](https://github.com/M0SAIF-ANTNET/drug-discovery-ml) | EGFR bioactivity prediction from chemical structure: ChEMBL dataset, scaffold split, tuned classifiers |
+| [Fraud detection](https://github.com/M0SAIF-ANTNET/financial-fraud-detection-system) | Kafka ingestion, stateful feature engineering, Random Forest scoring and a live risk dashboard |
+| [Ultrasonic sleep](https://github.com/M0SAIF-ANTNET/ULTRASONIC_SLEEP_SYSTEM) | Sleep system with an ML layer: quiz, recommendation, approval, morning feedback over an ESP32 backend |
+| [Smart safe](https://github.com/M0SAIF-ANTNET/Smart-Locking-System) | ESP32 multi-factor lock firmware: keypad, RFID, servo, OLED display, MQTT telemetry |
+| [Jahez](https://github.com/M0SAIF-ANTNET/jahez-website-Event-management-system) | Event management, community platform and certificate system |
+| [pydns](https://github.com/M0SAIF-ANTNET/pydns) | Local domain manager: clean domains instead of localhost ports |
+
+## Tools I reach for
+
+Python · TypeScript · C / C++ · Java · Node · React · FastAPI · Kafka · PyTorch · scikit-learn · ESP32 · Linux
+
+---
+
+Smaller projects live in the repo list: [github.com/M0SAIF-ANTNET?tab=repositories](https://github.com/M0SAIF-ANTNET?tab=repositories)
